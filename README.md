@@ -1,6 +1,6 @@
-# Лабораторная работа №6
+# Лабораторные работы №6 и №7
 
-Работа с docker и docker compose
+Работа с Docker, Docker Compose и GitHub Actions.
 
 ## Структура директории `java`
 
@@ -36,3 +36,9 @@
 | `DB_PASSWORD` | Пароль от БД (должен совпадать с `POSTGRES_PASSWORD`) | <нет>
 | `DB_PORT`     | Порт, который прослушивает БД                         | 5432
 | `DB_NAME`     | Имя БД (должен совпадать с `POSTGRES_DB`)             | <нет>
+
+## CI/CD
+
+- `Full tests` запускает все тесты при обновлении `main`.
+- `Regression test` проверяет API пользователей при открытии и обновлении PR в `main`.
+- `Build and Delivery` публикует образ backend в Docker Hub после успешного `Full tests`.
