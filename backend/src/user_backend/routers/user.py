@@ -49,7 +49,7 @@ async def get_users():
 
 @router.post(
     "/",
-    status_code=status.HTTP_201_CREATED,
+    status_code=status.HTTP_200_OK,
     response_model=int,
     summary="Create a user and return its ID",
 )
